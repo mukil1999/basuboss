@@ -32,6 +32,11 @@ namespace Temperature.Controllers
 
             });
         }
+        // maser class
+        public void boss()
+        {
+
+        }
 
 
 
